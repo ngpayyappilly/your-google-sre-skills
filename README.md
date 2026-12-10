@@ -2,7 +2,7 @@
 
 A Claude skill with 57 practical Site Reliability Engineering playbooks. Ask Claude about SLOs, alerting, incidents, postmortems, resilience, capacity, releases, security recovery, AI-assisted operations, or building an SRE team, and it follows a structured workflow and produces a ready-to-use deliverable.
 
-The playbooks are original text informed by Google's public SRE books (see `skills/google-sre-skills/sources.md`). This is an independent project, not affiliated with or endorsed by Google.
+The playbooks are original text informed by Google's public SRE books (see `skills/sre-playbooks/sources.md`). This is an independent project, not affiliated with or endorsed by Google.
 
 ## What you get
 
@@ -15,22 +15,30 @@ The playbooks are original text informed by Google's public SRE books (see `skil
 
 ## Install
 
-**Claude.ai / Desktop:** Settings, Capabilities, Skills, upload `dist/google-sre-skills.zip`.
-
-**Claude Code plugin:**
+**Claude Code, one step** (v2.1.275 or later):
 ```text
-/plugin marketplace add ngpayyappilly/your-google-sre-skills
-/plugin install google-sre-skills@your-google-sre-skills
+/plugin install sre-playbooks --marketplace ngpayyappilly/your-google-sre-skills
 ```
 
-**Claude Code manual:** copy `skills/google-sre-skills/` into `~/.claude/skills/` or a project's `.claude/skills/`.
+**Claude Code, two steps:**
+```text
+/plugin marketplace add ngpayyappilly/your-google-sre-skills
+/plugin install sre-playbooks@ngpayyappilly-sre
+```
+
+**Claude.ai / Desktop (upload a skill):** zip the skill folder and upload it under Settings, Capabilities, Skills:
+```bash
+cd skills && zip -r sre-playbooks.zip sre-playbooks
+```
+
+**Manual:** copy `skills/sre-playbooks/` into `~/.claude/skills/` or a project's `.claude/skills/`.
 
 Then see [`docs/USAGE.md`](docs/USAGE.md).
 
 ## Layout
 
 ```text
-skills/google-sre-skills/
+skills/sre-playbooks/
   SKILL.md        router: index, working rules, chains
   playbooks/      57 playbooks by group
   foundations/    evidence rules, telemetry analysis
@@ -43,11 +51,13 @@ skills/google-sre-skills/
   learning/       curricula
   sources.md      public references
 .claude-plugin/   plugin and marketplace manifests
-dist/             zip for upload
+evals/            plugin eval cases (claude plugin eval)
+assets/icon.png   listing icon
+PRIVACY.md        privacy statement
 docs/USAGE.md     user guide
 ```
 
-Rebuild the zip after edits: `cd skills && zip -r ../dist/google-sre-skills.zip google-sre-skills`
+Validate before releasing: `claude plugin validate . --strict`. Run the eval suite with `claude plugin eval .`. Bump `version` in `.claude-plugin/plugin.json` and `marketplace.json` on every release.
 
 ## License
 

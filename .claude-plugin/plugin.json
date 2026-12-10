@@ -1,7 +1,15 @@
 {
-  "name": "google-sre-skills",
-  "version": "2.1.0",
-  "description": "57 practical SRE playbooks (SLOs, alerting, incidents, postmortems, resilience, capacity, delivery, security, AI-assisted ops, team practice) with templates and learning paths.",
+  "name": "sre-playbooks",
+  "displayName": "SRE Playbooks",
+  "version": "1.0.0",
+  "description": "57 practical SRE playbooks (SLOs, alerting, incidents, postmortems, resilience, capacity, delivery, security recovery, AI-assisted ops, team practice) with templates, worked examples and learning paths.",
+  "author": { "name": "ngpayyappilly", "url": "https://github.com/ngpayyappilly" },
+  "homepage": "https://github.com/ngpayyappilly/your-google-sre-skills",
+  "repository": "https://github.com/ngpayyappilly/your-google-sre-skills",
   "license": "MIT",
-  "keywords": ["sre", "reliability", "slo", "incident-management", "observability", "devops"]
+  "keywords": ["sre", "reliability", "slo", "incident-management", "observability", "devops"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/ngpayyappilly/your-google-sre-skills#readme",
+  "supportUrl": "https://github.com/ngpayyappilly/your-google-sre-skills/issues",
+  "privacyPolicyUrl": "https://github.com/ngpayyappilly/your-google-sre-skills/blob/main/PRIVACY.md"
 }

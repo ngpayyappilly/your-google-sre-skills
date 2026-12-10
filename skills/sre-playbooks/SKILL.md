@@ -1,6 +1,7 @@
 ---
-name: google-sre-skills
-description: Practical Site Reliability Engineering playbooks based on Google's public SRE books. Use for SLI/SLO and error-budget design, burn-rate alerting, alert and pager noise, on-call health, incident command, troubleshooting, postmortems, overload, cascading failures, load balancing, capacity and peak-season readiness, chaos and game-day planning, quantitative design reviews, canaries, release and config safety, toil, data durability, disaster recovery, security incidents, AI-assisted ops, and SRE team, culture and hiring questions.
+name: sre-playbooks
+description: Use for any site reliability engineering (SRE) or production-operations task, even if the user never says SRE: defining SLIs, SLOs and error budgets; burn-rate alerts; noisy alerts and pager load; being paged or running an incident; troubleshooting a production outage; writing a blameless postmortem; sizing capacity or preparing for a traffic peak or sale; overload, retry storms and cascading failures; load balancing; canary, release and config-change safety; chaos or game-day planning; backups and disaster recovery; security incident response; toil and automation; AI-assisted operations; SRE team structure, on-call, hiring and culture. Gives 57 step-by-step playbooks with templates and worked examples, informed by Google's public SRE books.
+license: MIT
 ---
 
 # SRE Playbooks

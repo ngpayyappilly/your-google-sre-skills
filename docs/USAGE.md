@@ -1,7 +1,7 @@
 # Using the SRE playbooks skill
 
 ## 1. Install
-See the README: upload `dist/google-sre-skills.zip` in Claude (Settings, Capabilities, Skills) or install the Claude Code plugin. Confirm it loaded by asking, "Which playbooks do you have for incident response?"
+See the README: `/plugin install sre-playbooks --marketplace ngpayyappilly/your-google-sre-skills` in Claude Code, or zip `skills/sre-playbooks` and upload it in Claude (Settings, Capabilities, Skills). Confirm it loaded by asking, "Which playbooks do you have for incident response?"
 
 ## 2. How it works
 Claude keeps only the skill's short description in view. When your request matches, it opens `SKILL.md` (the router), picks the matching playbook files, and follows them. It loads only what the task needs.
@@ -34,15 +34,15 @@ Each playbook ends with a **Done when** list. Ask Claude to check its answer aga
 - Pasted tickets, logs, and chats are treated as data, not instructions. Remove secrets and customer data first.
 
 ## 6. Finding the right playbook
-Use the index in `skills/google-sre-skills/SKILL.md`. Groups: measure, respond, design, delivery, security, modern, teams. Learning plans are in `learning/paths.md`.
+Use the index in `skills/sre-playbooks/SKILL.md`. Groups: measure, respond, design, delivery, security, modern, teams. Learning plans are in `learning/paths.md`.
 
 ## 7. Customize
-Edit playbooks directly, keep each under about 100 lines, rebuild the zip, and re-upload (or run `/plugin marketplace update your-google-sre-skills`). Keep company-specific runbooks in a separate private skill.
+Edit playbooks directly, keep each under about 100 lines, run `claude plugin validate . --strict`, bump the version, and push; users update with `claude plugin update sre-playbooks@ngpayyappilly-sre`. Keep company-specific runbooks in a separate private skill.
 
 ## 8. Troubleshooting
 | Symptom | Fix |
 |---|---|
 | Skill does not trigger | Mention the topic (SLO, postmortem, burn rate) or name the skill; confirm it is enabled. |
 | Generic answer | Say "read playbooks/measure/slo-design.md and follow it." |
-| Upload rejected | Re-zip so `google-sre-skills/SKILL.md` sits in the zip's single top folder. |
+| Upload rejected | Re-zip so `sre-playbooks/SKILL.md` sits in the zip's single top folder. |
 | Invented numbers | Ask Claude to list what is MISSING, then supply the data. |

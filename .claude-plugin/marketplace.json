@@ -1,0 +1,13 @@
+{
+  "name": "your-google-sre-skills",
+  "owner": { "name": "ngpayyappilly" },
+  "plugins": [
+    {
+      "name": "google-sre-skills",
+      "source": "./",
+      "description": "57 practical SRE playbooks with templates and learning paths.",
+      "version": "2.1.0",
+      "license": "MIT"
+    }
+  ]
+}

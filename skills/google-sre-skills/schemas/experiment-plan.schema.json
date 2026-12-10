@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment plan (planning artifact)",
+  "description": "A proposal for review. Never an authorization. execution_authorized is always false in this skill's output.",
+  "type": "object",
+  "required": ["journey", "steady_state", "rules_of_engagement", "hypothesis", "design", "safety", "decision_state", "execution_authorized"],
+  "properties": {
+    "journey": { "type": "string" },
+    "steady_state": {
+      "type": "object",
+      "required": ["sli", "slo"],
+      "properties": { "sli": { "type": "string" }, "slo": { "type": "string" }, "error_budget_note": { "type": "string" } }
+    },
+    "rules_of_engagement": {
+      "type": "object",
+      "description": "Supplied by owners. Use the string MISSING for anything not provided.",
+      "properties": {
+        "environments": { "type": "array", "items": { "type": "string" } },
+        "exact_targets": { "type": "array", "items": { "type": "string", "not": { "pattern": "\\*" } } },
+        "time_windows": { "type": "string" },
+        "data_boundaries": { "type": "string" },
+        "approvers": { "type": "array", "items": { "type": "string" } },
+        "abort_authority": { "type": "string" },
+        "approval_expiry": { "type": "string" }
+      }
+    },
+    "evidence": { "type": "array", "items": { "$ref": "evidence-record.schema.json" } },
+    "hypothesis": { "type": "string", "description": "If <fault>, then <journey> stays within <SLO> because <mechanism>." },
+    "design": {
+      "type": "object",
+      "required": ["fault", "intensity", "duration", "predicted_blast_radius"],
+      "properties": {
+        "fault": { "type": "string" },
+        "intensity": { "type": "string" },
+        "duration": { "type": "string" },
+        "predicted_blast_radius": { "type": "string" },
+        "enforced_limits": { "type": "string" }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "required": ["abort_conditions", "stop_mechanism", "cleanup", "recovery_verification"],
+      "properties": {
+        "abort_conditions": { "type": "array", "items": { "type": "string" } },
+        "stop_mechanism": { "type": "string" },
+        "cleanup": { "type": "string" },
+        "recovery_verification": { "type": "string" }
+      }
+    },
+    "checklist": { "type": "object", "additionalProperties": { "type": "boolean" } },
+    "decision_state": { "enum": ["READINESS_WORK_ONLY", "NEEDS_EVIDENCE", "BLOCKED", "READY_FOR_EXTERNAL_REVIEW"] },
+    "blocked_reasons": { "type": "array", "items": { "type": "string" } },
+    "execution_authorized": { "const": false },
+    "remediations": {
+      "type": "array",
+      "items": { "type": "object", "required": ["action", "owner", "acceptance"], "properties": { "action": { "type": "string" }, "owner": { "type": "string" }, "acceptance": { "type": "string" } } }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "google-sre-skills",
+  "version": "2.1.0",
+  "description": "57 practical SRE playbooks (SLOs, alerting, incidents, postmortems, resilience, capacity, delivery, security, AI-assisted ops, team practice) with templates and learning paths.",
+  "license": "MIT",
+  "keywords": ["sre", "reliability", "slo", "incident-management", "observability", "devops"]
+}

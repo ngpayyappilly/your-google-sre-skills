@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence record",
+  "description": "One fact or dependency edge with its source and freshness.",
+  "type": "object",
+  "required": ["claim", "class", "source"],
+  "properties": {
+    "claim": { "type": "string", "description": "e.g. checkout-api calls ledger-db" },
+    "class": { "enum": ["observed", "declared", "inferred", "stale", "unknown"] },
+    "source": { "type": "string", "description": "Where it came from: file, dashboard, query, person" },
+    "collected_at": { "type": "string", "format": "date-time" },
+    "freshness_limit": { "type": "string", "description": "Agreed maximum age, e.g. 7d" },
+    "confidence": { "enum": ["low", "medium", "high"] },
+    "contradicted_by": { "type": "array", "items": { "type": "string" } },
+    "capability_status": { "enum": ["AVAILABLE", "PARTIAL", "UNAVAILABLE", "UNAUTHORIZED", "UNKNOWN"] }
+  }
+}

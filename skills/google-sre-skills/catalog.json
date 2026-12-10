@@ -1,0 +1,699 @@
+{
+ "skill": "google-sre-skills",
+ "count": 57,
+ "playbooks": [
+  {
+   "name": "alert-pruning",
+   "group": "measure",
+   "path": "playbooks/measure/alert-pruning.md",
+   "title": "Alert noise reduction",
+   "use_when": "responders are overwhelmed, pages are often false or ignored, or alerts fire without action.",
+   "next": [
+    "burn-rate-alerts",
+    "page-gating",
+    "oncall-health",
+    "toil-reduction"
+   ]
+  },
+  {
+   "name": "anomaly-baselines",
+   "group": "measure",
+   "path": "playbooks/measure/anomaly-baselines.md",
+   "title": "Anomaly detection and seasonal baselines",
+   "use_when": "fixed thresholds fail because traffic varies by hour, day, season, or launch, or you want statistical detection beside SLO alerts.",
+   "next": [
+    "burn-rate-alerts",
+    "telemetry-and-signals",
+    "capacity-planning"
+   ]
+  },
+  {
+   "name": "availability-arithmetic",
+   "group": "measure",
+   "path": "playbooks/measure/availability-arithmetic.md",
+   "title": "Availability arithmetic",
+   "use_when": "converting nines into downtime or bad-event allowances, checking if a design can hit a target, or explaining a target to non-engineers.",
+   "next": [
+    "slo-design",
+    "error-budget-rules",
+    "burn-rate-alerts"
+   ]
+  },
+  {
+   "name": "burn-rate-alerts",
+   "group": "measure",
+   "path": "playbooks/measure/burn-rate-alerts.md",
+   "title": "Burn-rate alerting on SLOs",
+   "use_when": "turning an SLO into pages and tickets, or replacing threshold alerts that are noisy or late.",
+   "next": [
+    "page-gating",
+    "alert-pruning",
+    "error-budget-rules"
+   ]
+  },
+  {
+   "name": "error-budget-rules",
+   "group": "measure",
+   "path": "playbooks/measure/error-budget-rules.md",
+   "title": "Error budget policy",
+   "use_when": "SLOs exist and you must decide what happens as the budget is consumed or exhausted.",
+   "next": [
+    "burn-rate-alerts",
+    "blameless-postmortems",
+    "slo-design"
+   ]
+  },
+  {
+   "name": "reliability-business-case",
+   "group": "measure",
+   "path": "playbooks/measure/reliability-business-case.md",
+   "title": "Reliability business case",
+   "use_when": "you must justify reliability investment to leadership, finance, or a product owner who sees only feature velocity.",
+   "next": [
+    "risk-appetite",
+    "availability-arithmetic",
+    "slo-design"
+   ]
+  },
+  {
+   "name": "risk-appetite",
+   "group": "measure",
+   "path": "playbooks/measure/risk-appetite.md",
+   "title": "Risk appetite: choosing a real reliability target",
+   "use_when": "someone asks for 100%, a target is picked by vibe, or you must balance feature speed against stability.",
+   "next": [
+    "slo-design",
+    "error-budget-rules",
+    "availability-arithmetic"
+   ]
+  },
+  {
+   "name": "simplicity-review",
+   "group": "measure",
+   "path": "playbooks/measure/simplicity-review.md",
+   "title": "Simplicity review",
+   "use_when": "a system or proposal feels hard to reason about, or you need to cut accidental complexity before it hurts reliability.",
+   "next": [
+    "resilience-design",
+    "config-safety",
+    "quantitative-design-review"
+   ]
+  },
+  {
+   "name": "slo-composition",
+   "group": "measure",
+   "path": "playbooks/measure/slo-composition.md",
+   "title": "Composing SLOs across dependencies",
+   "use_when": "a journey crosses several services, a vendor, or a shared platform, and you must know what is achievable.",
+   "next": [
+    "availability-arithmetic",
+    "resilience-design",
+    "cascade-breaking"
+   ]
+  },
+  {
+   "name": "slo-design",
+   "group": "measure",
+   "path": "playbooks/measure/slo-design.md",
+   "title": "SLI and SLO design from user journeys",
+   "use_when": "creating or revising SLIs and SLOs, writing an SLO document, or deciding what to measure.",
+   "next": [
+    "error-budget-rules",
+    "burn-rate-alerts",
+    "slo-composition",
+    "availability-arithmetic"
+   ]
+  },
+  {
+   "name": "sre-primer",
+   "group": "measure",
+   "path": "playbooks/measure/sre-primer.md",
+   "title": "SRE primer: what the discipline is and how to start one",
+   "use_when": "someone asks what SRE is, how it differs from ops or DevOps, or wants a charter for a first SRE effort.",
+   "next": [
+    "slo-design",
+    "error-budget-rules",
+    "toil-reduction",
+    "sre-team-shapes"
+   ]
+  },
+  {
+   "name": "telemetry-and-signals",
+   "group": "measure",
+   "path": "playbooks/measure/telemetry-and-signals.md",
+   "title": "Monitoring and observability design",
+   "use_when": "designing dashboards and telemetry, choosing signals, or controlling telemetry cost and quality.",
+   "next": [
+    "burn-rate-alerts",
+    "alert-pruning",
+    "anomaly-baselines"
+   ]
+  },
+  {
+   "name": "toil-reduction",
+   "group": "measure",
+   "path": "playbooks/measure/toil-reduction.md",
+   "title": "Toil measurement and elimination",
+   "use_when": "engineers spend large time on manual, repetitive operational work, or you must pick automation targets.",
+   "next": [
+    "automation-levels",
+    "sre-engineering-work",
+    "oncall-health"
+   ]
+  },
+  {
+   "name": "blameless-postmortems",
+   "group": "respond",
+   "path": "playbooks/respond/blameless-postmortems.md",
+   "title": "Blameless postmortems",
+   "use_when": "after an incident or near miss, you need a learning document and follow-up that actually gets done.",
+   "next": [
+    "outage-trends",
+    "error-budget-rules",
+    "systems-safety-analysis"
+   ]
+  },
+  {
+   "name": "debugging-production",
+   "group": "respond",
+   "path": "playbooks/respond/debugging-production.md",
+   "title": "Hypothesis-driven production troubleshooting",
+   "use_when": "something is wrong in production and the cause is unclear.",
+   "next": [
+    "first-response",
+    "incident-command",
+    "blameless-postmortems"
+   ]
+  },
+  {
+   "name": "first-response",
+   "group": "respond",
+   "path": "playbooks/respond/first-response.md",
+   "title": "First response: stop the bleeding",
+   "use_when": "you are paged or alerted and users are impacted, and you need the first 15 minutes to be disciplined.",
+   "next": [
+    "incident-command",
+    "debugging-production",
+    "blameless-postmortems"
+   ]
+  },
+  {
+   "name": "incident-command",
+   "group": "respond",
+   "path": "playbooks/respond/incident-command.md",
+   "title": "Incident management with clear roles",
+   "use_when": "an incident needs coordination across people or teams.",
+   "next": [
+    "first-response",
+    "blameless-postmortems",
+    "org-crisis"
+   ]
+  },
+  {
+   "name": "oncall-health",
+   "group": "respond",
+   "path": "playbooks/respond/oncall-health.md",
+   "title": "On-call program health",
+   "use_when": "setting up or fixing a rotation, handoffs, load limits, or compensation and fatigue concerns.",
+   "next": [
+    "alert-pruning",
+    "page-gating",
+    "ops-overload-rescue",
+    "sre-hiring-onboarding"
+   ]
+  },
+  {
+   "name": "org-crisis",
+   "group": "respond",
+   "path": "playbooks/respond/org-crisis.md",
+   "title": "Organization-wide crisis management",
+   "use_when": "an event spans many teams or the business: major multi-service outage, data exposure, loss of a region or vendor, or simultaneous security and availability impact.",
+   "next": [
+    "incident-command",
+    "security-incident-handling",
+    "disaster-readiness"
+   ]
+  },
+  {
+   "name": "outage-trends",
+   "group": "respond",
+   "path": "playbooks/respond/outage-trends.md",
+   "title": "Outage tracking and trend analysis",
+   "use_when": "you want data across incidents to guide planning, not to rank teams.",
+   "next": [
+    "blameless-postmortems",
+    "error-budget-rules",
+    "production-review-meetings"
+   ]
+  },
+  {
+   "name": "page-gating",
+   "group": "respond",
+   "path": "playbooks/respond/page-gating.md",
+   "title": "Page gating: what deserves to wake a human",
+   "use_when": "adding a new alert, reviewing a service before it joins the rotation, or auditing existing pages.",
+   "next": [
+    "burn-rate-alerts",
+    "alert-pruning",
+    "oncall-health"
+   ]
+  },
+  {
+   "name": "systems-safety-analysis",
+   "group": "respond",
+   "path": "playbooks/respond/systems-safety-analysis.md",
+   "title": "Systems-theoretic safety analysis (STPA and CAST)",
+   "use_when": "failures come from interactions among components, automation, and people rather than a single broken part; or you want to analyze a control loop (autoscaler, deploy system, failover manager) for hazards.",
+   "next": [
+    "blameless-postmortems",
+    "chaos-planning",
+    "resilience-design"
+   ]
+  },
+  {
+   "name": "capacity-planning",
+   "group": "design",
+   "path": "playbooks/design/capacity-planning.md",
+   "title": "Capacity planning",
+   "use_when": "forecasting demand, sizing for failure domains, or planning hardware, quota, or accelerator fleets.",
+   "next": [
+    "peak-season-readiness",
+    "overload-protection",
+    "availability-arithmetic"
+   ]
+  },
+  {
+   "name": "cascade-breaking",
+   "group": "design",
+   "path": "playbooks/design/cascade-breaking.md",
+   "title": "Preventing and breaking cascading failures",
+   "use_when": "a local failure risks spreading, or an incident shows load or errors amplifying across services.",
+   "next": [
+    "overload-protection",
+    "resilience-design",
+    "traffic-balancing"
+   ]
+  },
+  {
+   "name": "chaos-planning",
+   "group": "design",
+   "path": "playbooks/design/chaos-planning.md",
+   "title": "Chaos experiment planning (planning only)",
+   "use_when": "preparing resilience experiments or game days, reviewing blast radius, or converting incidents into testable hypotheses. This playbook produces plans and reviews. It does not run faults and cannot grant permission to run them.",
+   "next": [
+    "slo-design",
+    "systems-safety-analysis",
+    "resilience-design",
+    "reliability-testing"
+   ]
+  },
+  {
+   "name": "consensus-systems",
+   "group": "design",
+   "path": "playbooks/design/consensus-systems.md",
+   "title": "Reliable use of distributed consensus",
+   "use_when": "a design needs leader election, locks, configuration stores, or replicated state machines.",
+   "next": [
+    "resilience-design",
+    "data-durability",
+    "overload-protection"
+   ]
+  },
+  {
+   "name": "data-durability",
+   "group": "design",
+   "path": "playbooks/design/data-durability.md",
+   "title": "Data integrity and recovery objectives",
+   "use_when": "defining how much data loss and downtime is acceptable, or validating that backups and replicas actually work.",
+   "next": [
+    "disaster-readiness",
+    "data-pipeline-slos",
+    "reliability-testing"
+   ]
+  },
+  {
+   "name": "data-pipeline-slos",
+   "group": "design",
+   "path": "playbooks/design/data-pipeline-slos.md",
+   "title": "Data pipeline reliability",
+   "use_when": "batch or streaming pipelines feed products, analytics, or ML, and you need SLOs and operational discipline for them.",
+   "next": [
+    "slo-design",
+    "data-durability",
+    "telemetry-and-signals"
+   ]
+  },
+  {
+   "name": "overload-protection",
+   "group": "design",
+   "path": "playbooks/design/overload-protection.md",
+   "title": "Handling overload",
+   "use_when": "demand exceeds capacity, or you design so that it degrades gracefully.",
+   "next": [
+    "cascade-breaking",
+    "traffic-balancing",
+    "capacity-planning"
+   ]
+  },
+  {
+   "name": "peak-season-readiness",
+   "group": "design",
+   "path": "playbooks/design/peak-season-readiness.md",
+   "title": "Seasonal and peak-event readiness",
+   "use_when": "a predictable surge is coming (holiday sales, tax season, sports, product launch) and you need a go or no-go call.",
+   "next": [
+    "capacity-planning",
+    "chaos-planning",
+    "disaster-readiness",
+    "launch-readiness"
+   ]
+  },
+  {
+   "name": "quantitative-design-review",
+   "group": "design",
+   "path": "playbooks/design/quantitative-design-review.md",
+   "title": "Quantitative design review (non-abstract large system design)",
+   "use_when": "reviewing or creating a design where numbers matter: traffic, storage, bandwidth, latency, availability, cost.",
+   "next": [
+    "slo-composition",
+    "resilience-design",
+    "capacity-planning",
+    "simplicity-review"
+   ]
+  },
+  {
+   "name": "resilience-design",
+   "group": "design",
+   "path": "playbooks/design/resilience-design.md",
+   "title": "Designing for resilience",
+   "use_when": "reviewing or planning an architecture's failure behavior, blast radius, and degradation.",
+   "next": [
+    "cascade-breaking",
+    "overload-protection",
+    "traffic-balancing",
+    "reliability-testing"
+   ]
+  },
+  {
+   "name": "traffic-balancing",
+   "group": "design",
+   "path": "playbooks/design/traffic-balancing.md",
+   "title": "Load balancing and traffic management",
+   "use_when": "designing or debugging how requests get distributed, health checked, drained, and retried.",
+   "next": [
+    "overload-protection",
+    "cascade-breaking",
+    "capacity-planning"
+   ]
+  },
+  {
+   "name": "automation-levels",
+   "group": "delivery",
+   "path": "playbooks/delivery/automation-levels.md",
+   "title": "Automation with safe autonomy",
+   "use_when": "replacing manual operations with automation, or deciding how much authority automated systems should have.",
+   "next": [
+    "toil-reduction",
+    "ai-assisted-sre",
+    "platform-guardrails"
+   ]
+  },
+  {
+   "name": "canary-rollouts",
+   "group": "delivery",
+   "path": "playbooks/delivery/canary-rollouts.md",
+   "title": "Canary rollouts",
+   "use_when": "introducing a change to a live system gradually and deciding automatically whether to continue.",
+   "next": [
+    "release-pipeline",
+    "config-safety",
+    "burn-rate-alerts"
+   ]
+  },
+  {
+   "name": "config-safety",
+   "group": "delivery",
+   "path": "playbooks/delivery/config-safety.md",
+   "title": "Configuration design and safe config change",
+   "use_when": "designing configuration, or reviewing how config changes reach production.",
+   "next": [
+    "canary-rollouts",
+    "release-pipeline",
+    "simplicity-review"
+   ]
+  },
+  {
+   "name": "launch-readiness",
+   "group": "delivery",
+   "path": "playbooks/delivery/launch-readiness.md",
+   "title": "Reliable product launches",
+   "use_when": "a new service, feature, or major change is going live and needs a readiness check with an abort plan.",
+   "next": [
+    "peak-season-readiness",
+    "canary-rollouts",
+    "capacity-planning"
+   ]
+  },
+  {
+   "name": "platform-guardrails",
+   "group": "delivery",
+   "path": "playbooks/delivery/platform-guardrails.md",
+   "title": "Platform engineering with paved paths",
+   "use_when": "building or evaluating an internal platform so teams ship reliably without every team reinventing operations.",
+   "next": [
+    "automation-levels",
+    "sre-engineering-work",
+    "release-pipeline"
+   ]
+  },
+  {
+   "name": "release-pipeline",
+   "group": "delivery",
+   "path": "playbooks/delivery/release-pipeline.md",
+   "title": "Release engineering",
+   "use_when": "designing or fixing how code becomes a production artifact and how it is promoted and rolled back.",
+   "next": [
+    "canary-rollouts",
+    "config-safety",
+    "reliability-testing"
+   ]
+  },
+  {
+   "name": "reliability-testing",
+   "group": "delivery",
+   "path": "playbooks/delivery/reliability-testing.md",
+   "title": "Testing for reliability",
+   "use_when": "deciding which tests give confidence in failure behavior, recovery, and change safety.",
+   "next": [
+    "chaos-planning",
+    "canary-rollouts",
+    "data-durability"
+   ]
+  },
+  {
+   "name": "sre-engineering-work",
+   "group": "delivery",
+   "path": "playbooks/delivery/sre-engineering-work.md",
+   "title": "Software engineering within SRE",
+   "use_when": "deciding which engineering projects an SRE team should build and protecting time for them.",
+   "next": [
+    "toil-reduction",
+    "automation-levels",
+    "platform-guardrails"
+   ]
+  },
+  {
+   "name": "disaster-readiness",
+   "group": "security",
+   "path": "playbooks/security/disaster-readiness.md",
+   "title": "Disaster planning and drills",
+   "use_when": "preparing for loss of a datacenter, region, vendor, key people, or critical data; or reviewing recovery readiness.",
+   "next": [
+    "data-durability",
+    "org-crisis",
+    "peak-season-readiness"
+   ]
+  },
+  {
+   "name": "secure-reliable-tradeoffs",
+   "group": "security",
+   "path": "playbooks/security/secure-reliable-tradeoffs.md",
+   "title": "Designing for security and reliability together",
+   "use_when": "a decision pits security against availability, or you need controls that serve both.",
+   "next": [
+    "security-incident-handling",
+    "disaster-readiness",
+    "config-safety"
+   ]
+  },
+  {
+   "name": "security-incident-handling",
+   "group": "security",
+   "path": "playbooks/security/security-incident-handling.md",
+   "title": "Security incident response with SRE discipline",
+   "use_when": "a suspected or confirmed security event needs coordinated containment, investigation, and recovery.",
+   "next": [
+    "incident-command",
+    "secure-reliable-tradeoffs",
+    "blameless-postmortems"
+   ]
+  },
+  {
+   "name": "ai-assisted-sre",
+   "group": "modern",
+   "path": "playbooks/modern/ai-assisted-sre.md",
+   "title": "Using AI to support SRE work safely",
+   "use_when": "adopting AI assistants or agents for triage, summarization, drafting, or remediation in operations.",
+   "next": [
+    "automation-levels",
+    "incident-command",
+    "blameless-postmortems"
+   ]
+  },
+  {
+   "name": "cloud-shared-responsibility",
+   "group": "modern",
+   "path": "playbooks/modern/cloud-shared-responsibility.md",
+   "title": "Cloud reliability and shared responsibility",
+   "use_when": "running on a public cloud or other providers and you must reason about who owns what and how provider reliability affects your targets.",
+   "next": [
+    "slo-composition",
+    "capacity-planning",
+    "resilience-design"
+   ]
+  },
+  {
+   "name": "sre-for-ml-systems",
+   "group": "modern",
+   "path": "playbooks/modern/sre-for-ml-systems.md",
+   "title": "Reliability for machine learning and AI serving",
+   "use_when": "operating model training, evaluation, or inference services, accelerator fleets, or ML-backed products.",
+   "next": [
+    "slo-design",
+    "capacity-planning",
+    "canary-rollouts"
+   ]
+  },
+  {
+   "name": "sre-in-constrained-orgs",
+   "group": "modern",
+   "path": "playbooks/modern/sre-in-constrained-orgs.md",
+   "title": "SRE in small, legacy, or constrained environments",
+   "use_when": "you are a solo SRE, in a startup, a regulated or legacy shop, or without the resources the books assume.",
+   "next": [
+    "risk-appetite",
+    "toil-reduction",
+    "oncall-health",
+    "disaster-readiness"
+   ]
+  },
+  {
+   "name": "change-adoption",
+   "group": "teams",
+   "path": "playbooks/teams/change-adoption.md",
+   "title": "Adopting reliability practices across an organization",
+   "use_when": "rolling out SLOs, error budgets, postmortems, or other practices beyond a first team.",
+   "next": [
+    "sre-culture",
+    "sre-curriculum",
+    "slo-design"
+   ]
+  },
+  {
+   "name": "engagement-lifecycle",
+   "group": "teams",
+   "path": "playbooks/teams/engagement-lifecycle.md",
+   "title": "SRE engagement model",
+   "use_when": "deciding whether and how SRE should support a service, and how that support starts, changes, or ends.",
+   "next": [
+    "launch-readiness",
+    "sre-team-shapes",
+    "slo-design"
+   ]
+  },
+  {
+   "name": "ops-overload-rescue",
+   "group": "teams",
+   "path": "playbooks/teams/ops-overload-rescue.md",
+   "title": "Rescuing a team from operational overload",
+   "use_when": "a team is drowning in tickets, pages, and interrupts and cannot do engineering work.",
+   "next": [
+    "toil-reduction",
+    "alert-pruning",
+    "oncall-health"
+   ]
+  },
+  {
+   "name": "production-review-meetings",
+   "group": "teams",
+   "path": "playbooks/teams/production-review-meetings.md",
+   "title": "Production review meetings",
+   "use_when": "running a regular service review so reliability stays visible and decisions get made.",
+   "next": [
+    "outage-trends",
+    "error-budget-rules",
+    "stakeholder-communication"
+   ]
+  },
+  {
+   "name": "sre-culture",
+   "group": "teams",
+   "path": "playbooks/teams/sre-culture.md",
+   "title": "Building a blameless, learning culture",
+   "use_when": "fear, finger-pointing, hero worship, or silence about failures is slowing improvement.",
+   "next": [
+    "blameless-postmortems",
+    "stakeholder-communication",
+    "change-adoption"
+   ]
+  },
+  {
+   "name": "sre-curriculum",
+   "group": "teams",
+   "path": "playbooks/teams/sre-curriculum.md",
+   "title": "Building an SRE learning plan",
+   "use_when": "someone needs a structured path to learn SRE, or a team wants to upskill.",
+   "next": [
+    "sre-primer",
+    "sre-hiring-onboarding",
+    "change-adoption"
+   ]
+  },
+  {
+   "name": "sre-hiring-onboarding",
+   "group": "teams",
+   "path": "playbooks/teams/sre-hiring-onboarding.md",
+   "title": "Hiring and onboarding SREs",
+   "use_when": "designing interview loops, ramp plans, or career expectations for SRE roles.",
+   "next": [
+    "oncall-health",
+    "sre-curriculum",
+    "sre-team-shapes"
+   ]
+  },
+  {
+   "name": "sre-team-shapes",
+   "group": "teams",
+   "path": "playbooks/teams/sre-team-shapes.md",
+   "title": "SRE organization structures",
+   "use_when": "deciding how SRE should be organized relative to product and platform teams.",
+   "next": [
+    "engagement-lifecycle",
+    "sre-primer",
+    "change-adoption"
+   ]
+  },
+  {
+   "name": "stakeholder-communication",
+   "group": "teams",
+   "path": "playbooks/teams/stakeholder-communication.md",
+   "title": "Communication and collaboration for SRE",
+   "use_when": "aligning with product, leadership, customers, or other engineering teams about reliability.",
+   "next": [
+    "reliability-business-case",
+    "production-review-meetings",
+    "sre-culture"
+   ]
+  }
+ ]
+}

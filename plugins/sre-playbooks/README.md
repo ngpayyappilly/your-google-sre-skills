@@ -52,7 +52,6 @@ skills/sre-playbooks/
   sources.md      public references
 .claude-plugin/   plugin and marketplace manifests
 evals/            plugin eval cases (claude plugin eval)
-assets/icon.png   listing icon
 PRIVACY.md        privacy statement
 docs/USAGE.md     user guide
 ```

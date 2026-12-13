@@ -18,7 +18,7 @@
     "observability",
     "devops"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/ngpayyappilly/your-google-sre-skills/tree/main/plugins/sre-playbooks#readme",
   "supportUrl": "https://github.com/ngpayyappilly/your-google-sre-skills/issues",
   "privacyPolicyUrl": "https://github.com/ngpayyappilly/your-google-sre-skills/blob/main/plugins/sre-playbooks/PRIVACY.md"

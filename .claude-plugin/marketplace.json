@@ -1,11 +1,14 @@
 {
   "name": "ngpayyappilly-sre",
   "description": "SRE playbook plugins by ngpayyappilly.",
-  "owner": { "name": "ngpayyappilly", "url": "https://github.com/ngpayyappilly" },
+  "owner": {
+    "name": "ngpayyappilly",
+    "url": "https://github.com/ngpayyappilly"
+  },
   "plugins": [
     {
       "name": "sre-playbooks",
-      "source": "./",
+      "source": "./plugins/sre-playbooks",
       "description": "57 practical SRE playbooks with templates, worked examples and learning paths.",
       "version": "1.0.0",
       "license": "MIT"

@@ -42,5 +42,5 @@ Response-time check: detect <t1> + mitigate <t2> vs budget
 "Translate 99.95% over 30 days into minutes and into requests for 50M/month."
 
 ## Sources
-- https://sre.google/sre-book/embracing-risk/
-- https://sre.google/workbook/implementing-slos/
+- SRE Book (first edition), chapter "Embracing Risk"
+- SRE Workbook, chapter "Implementing SLOs"

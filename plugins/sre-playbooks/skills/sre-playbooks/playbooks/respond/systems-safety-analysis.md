@@ -60,5 +60,5 @@ Scenarios and requirements: <list with owners>
 "Analyze our autoscaler and deploy controller for hazardous control actions."
 
 ## Sources
-- https://sre.google/books/
+- Google SRE books hub (second edition)
 - MIT STPA Handbook (Leveson and Thomas) for the method itself

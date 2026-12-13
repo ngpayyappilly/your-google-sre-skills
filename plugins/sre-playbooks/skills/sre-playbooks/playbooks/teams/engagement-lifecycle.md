@@ -43,5 +43,5 @@ Goals: <list>   Review dates: <dates>   Exit conditions: <list>
 "Should SRE take on this service? Run an engagement assessment."
 
 ## Sources
-- https://sre.google/sre-book/evolving-sre-engagement-model/
-- https://sre.google/workbook/engagement-model/
+- SRE Book (first edition), chapter "Evolving SRE Engagement Model"
+- SRE Workbook, chapter "Engagement Model"

@@ -45,5 +45,5 @@ Control group: <how>   Abort action: <what>   Owner on call: <name>
 "Design a canary process for our API fleet."
 
 ## Sources
-- https://sre.google/workbook/canarying-releases/
-- https://sre.google/sre-book/release-engineering/
+- SRE Workbook, chapter "Canarying Releases"
+- SRE Book (first edition), chapter "Release Engineering"

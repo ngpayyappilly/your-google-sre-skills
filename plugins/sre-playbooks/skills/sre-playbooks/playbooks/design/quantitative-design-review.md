@@ -40,5 +40,5 @@ Use `templates/design-worksheet.md`.
 "Review this design with real numbers: 5k QPS, 2 TB/month growth."
 
 ## Sources
-- https://sre.google/workbook/non-abstract-design/
-- https://sre.google/sre-book/production-environment/
+- SRE Workbook, chapter "Non-Abstract Large System Design"
+- SRE Book (first edition), chapter "The Production Environment at Google"

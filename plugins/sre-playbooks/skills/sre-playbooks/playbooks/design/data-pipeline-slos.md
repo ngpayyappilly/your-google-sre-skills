@@ -49,5 +49,5 @@ Alerts: <rules>   Backfill procedure: <link>
 "Define SLOs for our nightly revenue pipeline."
 
 ## Sources
-- https://sre.google/sre-book/data-processing-pipelines/
-- https://sre.google/workbook/data-processing/
+- SRE Book (first edition), chapter "Data Processing Pipelines"
+- SRE Workbook, chapter "Data Processing Pipelines"

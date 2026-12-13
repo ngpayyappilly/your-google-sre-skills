@@ -44,5 +44,5 @@ Proposed investments: <list with expected effect>
 "Analyze last quarter's incidents for themes to fund."
 
 ## Sources
-- https://sre.google/sre-book/tracking-outages/
-- https://sre.google/sre-book/postmortem-culture/
+- SRE Book (first edition), chapter "Tracking Outages"
+- SRE Book (first edition), chapter "Postmortem Culture"

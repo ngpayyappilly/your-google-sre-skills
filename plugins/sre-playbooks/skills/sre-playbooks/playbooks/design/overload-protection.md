@@ -46,5 +46,5 @@ Shed policy: <rules>   Client limits: <rules>   Overload test: <date/result>
 "Design load shedding for our API during traffic spikes."
 
 ## Sources
-- https://sre.google/sre-book/handling-overload/
-- https://sre.google/workbook/overload/
+- SRE Book (first edition), chapter "Handling Overload"
+- SRE Workbook, chapter "Overload"

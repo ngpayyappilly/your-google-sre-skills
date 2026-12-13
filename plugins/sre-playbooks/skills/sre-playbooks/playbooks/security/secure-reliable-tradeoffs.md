@@ -43,4 +43,4 @@ Residual risks accepted: <list | owner>
 "Our WAF can take the site down. How do we balance security and uptime?"
 
 ## Sources
-- https://google.github.io/building-secure-and-reliable-systems/
+- Building Secure and Reliable Systems (Google, free online edition)

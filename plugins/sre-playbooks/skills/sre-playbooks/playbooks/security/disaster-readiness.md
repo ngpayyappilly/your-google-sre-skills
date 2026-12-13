@@ -44,5 +44,5 @@ Prestaged access: <list>   Next drill: <date>
 "Create a disaster recovery plan for losing our primary region."
 
 ## Sources
-- https://google.github.io/building-secure-and-reliable-systems/
-- https://sre.google/sre-book/data-integrity/
+- Building Secure and Reliable Systems (Google, free online edition)
+- SRE Book (first edition), chapter "Data Integrity"

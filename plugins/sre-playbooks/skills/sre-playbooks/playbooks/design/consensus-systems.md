@@ -44,5 +44,5 @@ Monitoring: <signals>   Restore test: <date>
 "We want a leader-election store for our scheduler. How should we run it?"
 
 ## Sources
-- https://sre.google/sre-book/managing-critical-state/
-- https://sre.google/sre-book/production-environment/
+- SRE Book (first edition), chapter "Managing Critical State: Distributed Consensus for Reliability"
+- SRE Book (first edition), chapter "The Production Environment at Google"

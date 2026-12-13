@@ -50,5 +50,5 @@ Target: <metric>  Result after 4 weeks: <metric>
 "Our primary gets 40 pages a night; here is the export. Build a cleanup plan."
 
 ## Sources
-- https://sre.google/sre-book/practical-alerting/
-- https://sre.google/sre-book/being-on-call/
+- SRE Book (first edition), chapter "Practical Alerting from Time-Series Data"
+- SRE Book (first edition), chapter "Being On-Call"

@@ -1,7 +1,7 @@
 {
   "name": "sre-playbooks",
   "displayName": "SRE Playbooks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "57 practical SRE playbooks (SLOs, alerting, incidents, postmortems, resilience, capacity, delivery, security recovery, AI-assisted ops, team practice) with templates, worked examples and learning paths.",
   "author": {
     "name": "ngpayyappilly",

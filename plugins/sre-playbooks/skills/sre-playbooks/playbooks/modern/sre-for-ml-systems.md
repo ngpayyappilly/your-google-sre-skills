@@ -45,5 +45,5 @@ Capacity tiers: <desc>   Drift alerts: <desc>   Fallbacks: <desc>
 "Define SLOs and rollout rules for our model-serving platform."
 
 ## Sources
-- https://sre.google/books/
-- https://cloud.google.com/blog/products/devops-sre/sre-book-second-edition
+- Google SRE books hub (second edition)
+- Google Cloud blog, announcement of the second edition of the SRE book

@@ -43,5 +43,5 @@ Single points of failure: <list | mitigation>
 "I'm the only SRE at a 30-person startup. Where do I start?"
 
 ## Sources
-- https://sre.google/workbook/team-lifecycles/
-- https://sre.google/sre-book/introduction/
+- SRE Workbook, chapter "SRE Team Lifecycles"
+- SRE Book (first edition), chapter "Introduction"

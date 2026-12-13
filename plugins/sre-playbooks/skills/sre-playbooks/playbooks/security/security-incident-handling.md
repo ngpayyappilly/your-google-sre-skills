@@ -44,5 +44,5 @@ Evidence preserved: <list>   Notifications: <who/when>   Fixes: <owner/date>
 "We suspect a leaked deploy credential. Guide the response."
 
 ## Sources
-- https://google.github.io/building-secure-and-reliable-systems/
-- https://sre.google/sre-book/managing-incidents/
+- Building Secure and Reliable Systems (Google, free online edition)
+- SRE Book (first edition), chapter "Managing Incidents"

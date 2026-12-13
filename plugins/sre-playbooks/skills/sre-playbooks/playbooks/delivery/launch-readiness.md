@@ -42,4 +42,4 @@ Use `templates/launch-checklist.md`.
 "We launch in two weeks. Run a launch readiness review."
 
 ## Sources
-- https://sre.google/sre-book/reliable-product-launches/
+- SRE Book (first edition), chapter "Reliable Product Launches"

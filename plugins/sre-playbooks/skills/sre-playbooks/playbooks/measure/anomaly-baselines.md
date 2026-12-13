@@ -46,5 +46,5 @@ Action on fire: <ticket|page> + runbook
 "Traffic is highly seasonal and fixed thresholds misfire. Propose a baseline approach."
 
 ## Sources
-- https://sre.google/sre-book/monitoring-distributed-systems/
-- https://sre.google/workbook/monitoring/
+- SRE Book (first edition), chapter "Monitoring Distributed Systems"
+- SRE Workbook, chapter "Monitoring"

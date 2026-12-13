@@ -45,5 +45,5 @@ Degradation tiers: <ordered>   Gaps accepted: <risk | owner | date>
 "Review this architecture for failure behavior and blast radius."
 
 ## Sources
-- https://sre.google/sre-book/addressing-cascading-failures/
-- https://sre.google/sre-book/production-environment/
+- SRE Book (first edition), chapter "Addressing Cascading Failures"
+- SRE Book (first edition), chapter "The Production Environment at Google"

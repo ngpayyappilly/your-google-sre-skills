@@ -45,5 +45,5 @@ Gap to target: <delta>   Chosen fix: <option>
 "Our journey calls four services at 99.9% each. What can we promise?"
 
 ## Sources
-- https://sre.google/workbook/implementing-slos/
-- https://sre.google/sre-book/service-level-objectives/
+- SRE Workbook, chapter "Implementing SLOs"
+- SRE Book (first edition), chapter "Service Level Objectives"

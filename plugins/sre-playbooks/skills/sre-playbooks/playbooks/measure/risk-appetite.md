@@ -47,5 +47,5 @@ Budget spending policy: <short>   Next review: <date>
 "Product wants 100% uptime for the dashboard. Help me pick a real target."
 
 ## Sources
-- https://sre.google/sre-book/embracing-risk/
-- https://sre.google/sre-book/service-level-objectives/
+- SRE Book (first edition), chapter "Embracing Risk"
+- SRE Book (first edition), chapter "Service Level Objectives"

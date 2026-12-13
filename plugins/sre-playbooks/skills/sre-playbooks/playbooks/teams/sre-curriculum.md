@@ -43,6 +43,6 @@ Capstone: <description>
 "Build a six-week SRE curriculum for a backend developer."
 
 ## Sources
-- https://sre.google/books/
-- https://sre.google/sre-book/table-of-contents/
-- https://sre.google/workbook/table-of-contents/
+- Google SRE books hub (second edition)
+- SRE Book (first edition), table of contents
+- SRE Workbook, table of contents

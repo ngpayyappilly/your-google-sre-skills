@@ -2,13 +2,13 @@
 
 These playbooks are original working guides informed by publicly available Google SRE material. They are not reproductions of it. Read the originals for depth.
 
-- Site Reliability Engineering (first edition, free online): https://sre.google/sre-book/table-of-contents/
-- The Site Reliability Workbook (free online): https://sre.google/workbook/table-of-contents/
-- Books hub, including the second edition: https://sre.google/books/
-- Second edition announcement: https://cloud.google.com/blog/products/devops-sre/sre-book-second-edition
-- Building Secure and Reliable Systems: https://google.github.io/building-secure-and-reliable-systems/
-- SRE on Google Cloud: https://sre.google/cloud/
-- Principles of Chaos Engineering: https://principlesofchaos.org/
+- Site Reliability Engineering, first edition (free online edition and print)
+- The Site Reliability Workbook (free online edition and print)
+- Google SRE books hub, including the second edition
+- Google Cloud blog, announcement of the second edition of the SRE book
+- Building Secure and Reliable Systems (Google, free online edition)
+- SRE on Google Cloud (Google SRE site)
+- Principles of Chaos Engineering
 - STPA method: Leveson and Thomas, STPA Handbook (MIT)
 
-Each playbook ends with chapter links for its topic.
+Each playbook ends with chapter citations for its topic. All are findable by title on the Google SRE site.

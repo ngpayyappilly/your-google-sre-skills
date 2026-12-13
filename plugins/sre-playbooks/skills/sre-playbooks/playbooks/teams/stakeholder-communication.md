@@ -42,4 +42,4 @@ Message (3 lines): <text>   Options: <A/B with tradeoffs>   Evidence: <links>
 "Help me write a note asking product to pause launches until reliability recovers."
 
 ## Sources
-- https://sre.google/sre-book/communication-and-collaboration/
+- SRE Book (first edition), chapter "Communication and Collaboration in SRE"

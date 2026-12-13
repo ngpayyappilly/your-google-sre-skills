@@ -42,5 +42,5 @@ Signals tracked: <metrics>   Review date: <date>
 "Our engineers hide incidents. How do we change the culture?"
 
 ## Sources
-- https://sre.google/sre-book/postmortem-culture/
-- https://sre.google/workbook/postmortem-culture/
+- SRE Book (first edition), chapter "Postmortem Culture"
+- SRE Workbook, chapter "Postmortem Culture"

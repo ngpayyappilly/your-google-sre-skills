@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Experiment plan (planning artifact)",
   "description": "A proposal for review. Never an authorization. execution_authorized is always false in this skill's output.",
   "type": "object",

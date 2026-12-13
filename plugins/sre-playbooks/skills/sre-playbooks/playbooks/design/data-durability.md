@@ -44,5 +44,5 @@ Gaps: <list>   Next drill: <date>
 "Define RPO and RTO for our databases and check if our backups work."
 
 ## Sources
-- https://sre.google/sre-book/data-integrity/
-- https://sre.google/sre-book/managing-critical-state/
+- SRE Book (first edition), chapter "Data Integrity"
+- SRE Book (first edition), chapter "Managing Critical State: Distributed Consensus for Reliability"

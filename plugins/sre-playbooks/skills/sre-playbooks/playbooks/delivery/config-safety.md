@@ -44,5 +44,5 @@ Last-known-good behavior: <desc>   Break-glass rule: <desc>
 "A bad config push caused our last outage. Redesign the process."
 
 ## Sources
-- https://sre.google/workbook/configuration-design/
-- https://sre.google/workbook/configuration-specifics/
+- SRE Workbook, chapter "Configuration Design"
+- SRE Workbook, chapter "Configuration Specifics"

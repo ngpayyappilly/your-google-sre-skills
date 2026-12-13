@@ -42,5 +42,5 @@ Risk of removal: <rating>   Rollback: <plan>
 "Review this service for accidental complexity; we have 40 feature flags."
 
 ## Sources
-- https://sre.google/sre-book/simplicity/
-- https://sre.google/workbook/simplicity/
+- SRE Book (first edition), chapter "Simplicity"
+- SRE Workbook, chapter "Simplicity"

@@ -46,5 +46,5 @@ Design fixes: <item | owner | due>   Test to prove: <description>
 "A retry storm took down three services. Explain and prevent."
 
 ## Sources
-- https://sre.google/sre-book/addressing-cascading-failures/
-- https://sre.google/sre-book/handling-overload/
+- SRE Book (first edition), chapter "Addressing Cascading Failures"
+- SRE Book (first edition), chapter "Handling Overload"

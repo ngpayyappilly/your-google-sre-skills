@@ -42,5 +42,5 @@ On-call readiness checklist: <items>
 "Design the interview loop and ramp plan for a new SRE."
 
 ## Sources
-- https://sre.google/sre-book/accelerating-sre-on-call/
-- https://sre.google/workbook/team-lifecycles/
+- SRE Book (first edition), chapter "Accelerating SREs to On-Call and Beyond"
+- SRE Workbook, chapter "SRE Team Lifecycles"

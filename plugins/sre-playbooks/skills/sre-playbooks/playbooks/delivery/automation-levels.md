@@ -49,5 +49,5 @@ Shadow results: <agreement %>   Kill switch: <how>   Review date: <date>
 "We want auto-remediation for node failures. What level is safe?"
 
 ## Sources
-- https://sre.google/sre-book/automation-at-google/
-- https://sre.google/sre-book/eliminating-toil/
+- SRE Book (first edition), chapter "The Evolution of Automation at Google"
+- SRE Book (first edition), chapter "Eliminating Toil"

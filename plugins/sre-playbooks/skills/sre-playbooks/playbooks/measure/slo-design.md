@@ -63,6 +63,6 @@ Use `templates/slo-document.md`.
 "Design SLIs and SLOs for our upload API. Interview me first."
 
 ## Sources
-- https://sre.google/sre-book/service-level-objectives/
-- https://sre.google/workbook/implementing-slos/
-- https://sre.google/workbook/slo-document/
+- SRE Book (first edition), chapter "Service Level Objectives"
+- SRE Workbook, chapter "Implementing SLOs"
+- SRE Workbook, chapter "Example SLO Document"

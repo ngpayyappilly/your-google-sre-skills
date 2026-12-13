@@ -47,5 +47,5 @@ Success measures: <list>
 "We want to start SRE for our payments and search services. Draft a charter and 90-day plan."
 
 ## Sources
-- https://sre.google/sre-book/introduction/
-- https://sre.google/workbook/how-sre-relates/
+- SRE Book (first edition), chapter "Introduction"
+- SRE Workbook, chapter "How SRE Relates to DevOps"

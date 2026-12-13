@@ -41,5 +41,5 @@ Interfaces: <list>   Revisit date: <date>
 "Should SRE be central, embedded, or hybrid for 60 services?"
 
 ## Sources
-- https://sre.google/workbook/team-lifecycles/
-- https://sre.google/workbook/how-sre-relates/
+- SRE Workbook, chapter "SRE Team Lifecycles"
+- SRE Workbook, chapter "How SRE Relates to DevOps"

@@ -45,6 +45,6 @@ Use `templates/postmortem.md`.
 "Write a postmortem from this timeline and chat export."
 
 ## Sources
-- https://sre.google/sre-book/postmortem-culture/
-- https://sre.google/workbook/postmortem-culture/
-- https://sre.google/workbook/postmortem-analysis/
+- SRE Book (first edition), chapter "Postmortem Culture"
+- SRE Workbook, chapter "Postmortem Culture"
+- SRE Workbook, chapter "Postmortem Analysis"

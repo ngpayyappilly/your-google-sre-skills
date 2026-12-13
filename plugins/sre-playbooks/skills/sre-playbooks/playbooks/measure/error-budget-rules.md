@@ -45,5 +45,5 @@ Use `templates/error-budget-policy.md`.
 "Draft an error budget policy for checkout at 99.9%."
 
 ## Sources
-- https://sre.google/workbook/error-budget-policy/
-- https://sre.google/sre-book/embracing-risk/
+- SRE Workbook, chapter "Error Budget Policy"
+- SRE Book (first edition), chapter "Embracing Risk"

@@ -59,5 +59,5 @@ Cause: <text>  Fix: <text>  Verification: <metric>
 "Latency doubled an hour ago and I cannot tell why. Guide me."
 
 ## Sources
-- https://sre.google/sre-book/effective-troubleshooting/
-- https://sre.google/sre-book/emergency-response/
+- SRE Book (first edition), chapter "Effective Troubleshooting"
+- SRE Book (first edition), chapter "Emergency Response"

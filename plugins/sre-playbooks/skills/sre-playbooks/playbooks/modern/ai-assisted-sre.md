@@ -45,5 +45,5 @@ Evaluation result: <summary>   Kill switch: <how>
 "Evaluate using an AI agent to triage alerts and propose rollbacks."
 
 ## Sources
-- https://sre.google/books/
-- https://cloud.google.com/blog/products/devops-sre/sre-book-second-edition
+- Google SRE books hub (second edition)
+- Google Cloud blog, announcement of the second edition of the SRE book

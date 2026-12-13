@@ -42,5 +42,5 @@ Runbook: <url>  Owner: <team>  Last tested: <date>
 "Review this new disk-space alert: should it page?"
 
 ## Sources
-- https://sre.google/sre-book/practical-alerting/
-- https://sre.google/sre-book/being-on-call/
+- SRE Book (first edition), chapter "Practical Alerting from Time-Series Data"
+- SRE Book (first edition), chapter "Being On-Call"

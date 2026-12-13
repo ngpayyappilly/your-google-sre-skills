@@ -43,4 +43,4 @@ Release controls: <list>   Metrics: <values>
 "Review our deploy pipeline for safety and speed."
 
 ## Sources
-- https://sre.google/sre-book/release-engineering/
+- SRE Book (first edition), chapter "Release Engineering"

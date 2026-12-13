@@ -46,5 +46,5 @@ Review: <metric, date>
 "Help me justify two engineers for reliability work to our CFO."
 
 ## Sources
-- https://sre.google/sre-book/embracing-risk/
-- https://sre.google/sre-book/introduction/
+- SRE Book (first edition), chapter "Embracing Risk"
+- SRE Book (first edition), chapter "Introduction"

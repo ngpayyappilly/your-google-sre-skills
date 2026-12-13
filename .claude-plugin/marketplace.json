@@ -10,7 +10,7 @@
       "name": "sre-playbooks",
       "source": "./plugins/sre-playbooks",
       "description": "57 practical SRE playbooks with templates, worked examples and learning paths.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT"
     }
   ]

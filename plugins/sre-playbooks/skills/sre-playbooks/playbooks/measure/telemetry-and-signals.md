@@ -48,5 +48,5 @@ Correlation keys: <ids>   Retention: <by class>   Cost owner: <name>
 "Review our monitoring for the order service and tell me what is missing."
 
 ## Sources
-- https://sre.google/sre-book/monitoring-distributed-systems/
-- https://sre.google/workbook/monitoring/
+- SRE Book (first edition), chapter "Monitoring Distributed Systems"
+- SRE Workbook, chapter "Monitoring"

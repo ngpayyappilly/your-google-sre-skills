@@ -43,5 +43,5 @@ Protected engineering time: <rule>
 "Pick the top three SRE engineering projects from this toil list."
 
 ## Sources
-- https://sre.google/sre-book/software-engineering-in-sre/
-- https://sre.google/sre-book/automation-at-google/
+- SRE Book (first edition), chapter "Software Engineering in SRE"
+- SRE Book (first edition), chapter "The Evolution of Automation at Google"

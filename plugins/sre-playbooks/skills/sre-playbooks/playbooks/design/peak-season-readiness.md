@@ -57,5 +57,5 @@ Open risks: <list>   Decision: GO | CONDITIONAL | NO-GO   Date: <date>
 "We have a big sale in 6 weeks. Run a readiness review."
 
 ## Sources
-- https://sre.google/sre-book/reliable-product-launches/
-- https://sre.google/workbook/managing-load/
+- SRE Book (first edition), chapter "Reliable Product Launches"
+- SRE Workbook, chapter "Managing Load"

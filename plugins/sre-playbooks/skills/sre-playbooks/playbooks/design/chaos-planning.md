@@ -59,6 +59,6 @@ Use `templates/chaos-experiment-plan.md`.
 "Plan a game day for our checkout dependency failure."
 
 ## Sources
-- https://sre.google/sre-book/testing-reliability/
-- https://sre.google/books/
-- https://principlesofchaos.org/
+- SRE Book (first edition), chapter "Testing for Reliability"
+- Google SRE books hub (second edition)
+- Principles of Chaos Engineering (principlesofchaos site)

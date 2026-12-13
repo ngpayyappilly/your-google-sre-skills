@@ -48,5 +48,5 @@ Decisions: <list>   Actions: <owner | due>
 "Set up a weekly production review for our service group."
 
 ## Sources
-- https://sre.google/sre-book/lessons-learned/
-- https://sre.google/workbook/slo-engineering-case-studies/
+- SRE Book (first edition), chapter "Lessons Learned from Other Industries"
+- SRE Workbook, chapter "SLO Engineering Case Studies"

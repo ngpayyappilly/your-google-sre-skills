@@ -44,5 +44,5 @@ Decisions log: time | decision | by whom | rationale
 "A regional outage plus suspected data exposure is unfolding. Structure the response."
 
 ## Sources
-- https://sre.google/sre-book/managing-incidents/
-- https://google.github.io/building-secure-and-reliable-systems/
+- SRE Book (first edition), chapter "Managing Incidents"
+- Building Secure and Reliable Systems (Google, free online edition)

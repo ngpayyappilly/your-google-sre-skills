@@ -44,6 +44,6 @@ Retry budget: <x%>   Drain/slow-start: <procedure>   Failover test date: <date>
 "Our load balancer keeps sending traffic to a slow node. Diagnose and fix."
 
 ## Sources
-- https://sre.google/sre-book/load-balancing-frontend/
-- https://sre.google/sre-book/load-balancing-datacenter/
-- https://sre.google/workbook/managing-load/
+- SRE Book (first edition), chapter "Load Balancing at the Frontend"
+- SRE Book (first edition), chapter "Load Balancing in the Datacenter"
+- SRE Workbook, chapter "Managing Load"

@@ -54,5 +54,5 @@ Runbook links: <urls>   Replay result: <summary>
 "Our checkout SLO is 99.9% over 30 days. Build the paging and ticketing rules from it."
 
 ## Sources
-- https://sre.google/workbook/alerting-on-slos/
-- https://sre.google/sre-book/practical-alerting/
+- SRE Workbook, chapter "Alerting on SLOs"
+- SRE Book (first edition), chapter "Practical Alerting from Time-Series Data"

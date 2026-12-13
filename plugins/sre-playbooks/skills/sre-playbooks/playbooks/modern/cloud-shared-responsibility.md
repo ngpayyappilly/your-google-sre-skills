@@ -45,5 +45,5 @@ Shared-fate risks: <list>   Escalation contact: <role>
 "Is our cloud provider's SLA enough for our 99.95% target?"
 
 ## Sources
-- https://sre.google/cloud/
-- https://sre.google/sre-book/production-environment/
+- SRE on Google Cloud (Google SRE site)
+- SRE Book (first edition), chapter "The Production Environment at Google"

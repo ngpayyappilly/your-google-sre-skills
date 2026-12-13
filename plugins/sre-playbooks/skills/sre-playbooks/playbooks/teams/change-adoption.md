@@ -42,5 +42,5 @@ Wave plan: <timeline>   Sponsor: <name>   Review date: <date>
 "Roll out SLOs across 20 teams over two quarters."
 
 ## Sources
-- https://sre.google/workbook/organizational-change/
-- https://sre.google/workbook/team-lifecycles/
+- SRE Workbook, chapter "Organizational Change"
+- SRE Workbook, chapter "SRE Team Lifecycles"

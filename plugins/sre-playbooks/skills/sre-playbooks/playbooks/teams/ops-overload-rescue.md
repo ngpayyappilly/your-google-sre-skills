@@ -43,5 +43,5 @@ Actions + owners: <list>   Exit criteria: <metrics>   Review cadence: <weekly>
 "My team is drowning in tickets and pages. Make a recovery plan."
 
 ## Sources
-- https://sre.google/sre-book/dealing-with-interrupts/
-- https://sre.google/sre-book/eliminating-toil/
+- SRE Book (first edition), chapter "Dealing with Interrupts"
+- SRE Book (first edition), chapter "Eliminating Toil"

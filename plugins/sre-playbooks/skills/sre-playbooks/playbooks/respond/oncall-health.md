@@ -44,6 +44,6 @@ Escalation: <ladder>  Training gate: <checklist>  Review date: <date>
 "Set up a healthy on-call rotation for a team of six."
 
 ## Sources
-- https://sre.google/sre-book/being-on-call/
-- https://sre.google/workbook/on-call/
-- https://sre.google/sre-book/accelerating-sre-on-call/
+- SRE Book (first edition), chapter "Being On-Call"
+- SRE Workbook, chapter "On-Call"
+- SRE Book (first edition), chapter "Accelerating SREs to On-Call and Beyond"

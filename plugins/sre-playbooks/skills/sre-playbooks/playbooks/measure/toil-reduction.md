@@ -44,5 +44,5 @@ Ceiling: <rule>   Hours returned this quarter: <n>
 "Our team spends most of the week on manual access requests and restarts. Prioritize what to fix."
 
 ## Sources
-- https://sre.google/sre-book/eliminating-toil/
-- https://sre.google/workbook/eliminating-toil/
+- SRE Book (first edition), chapter "Eliminating Toil"
+- SRE Workbook, chapter "Eliminating Toil"

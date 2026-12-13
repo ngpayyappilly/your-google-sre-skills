@@ -49,4 +49,4 @@ Gaps: <list>   Drill calendar: <dates>
 "Build a testing strategy for failover and recovery."
 
 ## Sources
-- https://sre.google/sre-book/testing-reliability/
+- SRE Book (first edition), chapter "Testing for Reliability"

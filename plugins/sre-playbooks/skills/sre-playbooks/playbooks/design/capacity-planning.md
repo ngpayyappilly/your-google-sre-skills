@@ -48,5 +48,5 @@ Forecast error last quarter: <%>
 "Plan capacity for the next 12 months given 8% monthly growth and a launch."
 
 ## Sources
-- https://sre.google/sre-book/software-engineering-in-sre/
-- https://sre.google/workbook/managing-load/
+- SRE Book (first edition), chapter "Software Engineering in SRE"
+- SRE Workbook, chapter "Managing Load"

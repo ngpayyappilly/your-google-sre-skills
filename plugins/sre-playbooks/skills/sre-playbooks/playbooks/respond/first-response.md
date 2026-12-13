@@ -44,5 +44,5 @@ Current status: <text>  Escalated to: <names>  Next update: <time>
 "I just got paged for checkout errors. What do I do in the first 15 minutes?"
 
 ## Sources
-- https://sre.google/sre-book/emergency-response/
-- https://sre.google/sre-book/managing-incidents/
+- SRE Book (first edition), chapter "Emergency Response"
+- SRE Book (first edition), chapter "Managing Incidents"

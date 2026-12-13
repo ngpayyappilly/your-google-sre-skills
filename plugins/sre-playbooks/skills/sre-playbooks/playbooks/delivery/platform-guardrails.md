@@ -43,5 +43,5 @@ Escape-hatch policy: <desc>   Roadmap: <top 3>
 "Design paved paths and guardrails for our internal platform."
 
 ## Sources
-- https://sre.google/books/
-- https://sre.google/sre-book/software-engineering-in-sre/
+- Google SRE books hub (second edition)
+- SRE Book (first edition), chapter "Software Engineering in SRE"

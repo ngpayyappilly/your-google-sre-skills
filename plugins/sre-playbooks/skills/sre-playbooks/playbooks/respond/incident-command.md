@@ -54,5 +54,5 @@ Use `templates/incident-state.md`.
 "Be my incident commander for a severity 1 login outage."
 
 ## Sources
-- https://sre.google/sre-book/managing-incidents/
-- https://sre.google/workbook/incident-response/
+- SRE Book (first edition), chapter "Managing Incidents"
+- SRE Workbook, chapter "Incident Response"

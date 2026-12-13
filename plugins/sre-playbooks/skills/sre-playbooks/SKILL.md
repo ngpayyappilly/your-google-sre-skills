@@ -10,7 +10,7 @@ Fifty-seven task playbooks for reliability work, plus templates and learning pat
 
 ## How to use
 
-1. Match the request to one or more playbooks in the index below. Each playbook is a Markdown file at `playbooks/<group>/<name>` (the group is the section heading's key: measure, respond, design, delivery, security, modern, teams). Choose the most specific, then follow its **Next** line for related ones.
+1. Match the request to one or more playbooks in the index below. Each playbook is a Markdown file at `playbooks/<group>/<name>` (the headings below map to the groups measure, respond, design, delivery, security, modern and teams in that order). Choose the most specific, then follow its **Next** line for related ones.
 2. Read the whole playbook file before answering (find it with a file search on its name). Do not rely on its title.
 3. Run its **Gather first** list with the user. If an input is missing, ask for it; do not invent it. Mark gaps `MISSING` or `UNKNOWN` in the output. Apply `foundations/evidence-and-tools.md` when facts come from tools or pasted material, and `foundations/telemetry-analysis.md` before reading metrics, logs or traces.
 4. Follow **Steps** and **Judgment calls**, then produce the **Deliverable** (several point to a file in `templates/`).

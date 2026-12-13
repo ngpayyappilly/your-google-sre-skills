@@ -1,15 +1,5 @@
 # Worked examples
 
-Fictional scenarios that show finished outputs. Use them to calibrate depth and format, not as data.
+Fictional scenarios that show finished outputs, so you can calibrate depth and format. They are illustrations, not data.
 
-| Example | Shows |
-|---|---|
-| slo-walkthrough | Journey interview to SLO document |
-| burn-rate-math | Budget and alert thresholds from first principles |
-| capacity-sizing | Sizing with failure-domain headroom |
-| peak-readiness-scorecard | Dependency scorecard with a CONDITIONAL decision |
-| incident-state-sample | A live incident document mid-response |
-| postmortem-sample | A short blameless postmortem |
-| chaos-blocked-request | How a risky request is refused and redirected |
-
-Each example is a Markdown file in this folder with the same name.
+The set covers: an SLO built from an owner interview; burn-rate arithmetic from first principles; capacity sizing with failure-domain headroom; a peak-readiness scorecard with a conditional decision; a live incident state document; a short blameless postmortem; and a risky chaos request that is refused and redirected.

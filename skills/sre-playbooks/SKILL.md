@@ -1,6 +1,6 @@
 ---
 name: sre-playbooks
-description: Use for any site reliability engineering (SRE) or production-operations task, even if the user never says SRE: defining SLIs, SLOs and error budgets; burn-rate alerts; noisy alerts and pager load; being paged or running an incident; troubleshooting a production outage; writing a blameless postmortem; sizing capacity or preparing for a traffic peak or sale; overload, retry storms and cascading failures; load balancing; canary, release and config-change safety; chaos or game-day planning; backups and disaster recovery; security incident response; toil and automation; AI-assisted operations; SRE team structure, on-call, hiring and culture. Gives 57 step-by-step playbooks with templates and worked examples, informed by Google's public SRE books.
+description: "Use for any site reliability engineering (SRE) or production-operations task, even if the user never says SRE: defining SLIs, SLOs and error budgets; burn-rate alerts; noisy alerts and pager load; being paged or running an incident; troubleshooting a production outage; writing a blameless postmortem; sizing capacity or preparing for a traffic peak or sale; overload, retry storms and cascading failures; load balancing; canary, release and config-change safety; chaos or game-day planning; backups and disaster recovery; security incident response; toil and automation; AI-assisted operations; SRE team structure, on-call, hiring and culture. Gives 57 step-by-step playbooks with templates and worked examples, informed by Google's public SRE books."
 license: MIT
 ---
 
